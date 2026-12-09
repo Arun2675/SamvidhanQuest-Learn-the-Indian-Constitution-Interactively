@@ -1,0 +1,421 @@
+{
+  "levels": [
+    {
+      "id": "preamble",
+      "title": "The Preamble",
+      "subtitle": "The soul and summary of the Constitution",
+      "icon": "📜",
+      "lessons": [
+        {
+          "title": "What is the Preamble?",
+          "body": "The Preamble is the introduction to the Constitution. It opens with \"WE, THE PEOPLE OF INDIA\", which shows that the Constitution draws its authority from the people. It states what kind of state India is, what it aims to achieve, and the date of adoption: 26 November 1949. The Constitution came fully into force on 26 January 1950, celebrated as Republic Day. The idea of a preamble was inspired by the US Constitution.",
+          "articles": ["Preamble"]
+        },
+        {
+          "title": "Where it came from",
+          "body": "The Preamble is based on the Objectives Resolution moved by Jawaharlal Nehru in the Constituent Assembly on 13 December 1946 and adopted on 22 January 1947. The resolution set out the ideals the new Constitution should achieve. The Constituent Assembly took almost three years to draft the Constitution, and the Preamble was finalised last, so that it matched the document it introduces.",
+          "articles": ["Preamble"]
+        },
+        {
+          "title": "Sovereign, Socialist, Secular, Democratic, Republic",
+          "body": "Sovereign: India makes its own decisions, free from outside control. Socialist: the state aims to reduce inequality. Secular: the state has no official religion and treats all religions equally. Democratic: the government is chosen by the people through elections. Republic: the head of state (the President) is elected, not a hereditary monarch. \"Socialist\" and \"Secular\" were added by the 42nd Amendment in 1976.",
+          "articles": ["Preamble", "42nd Amendment"]
+        },
+        {
+          "title": "Justice, Liberty, Equality, Fraternity",
+          "body": "The Preamble promises citizens: Justice - social, economic and political. Liberty - of thought, expression, belief, faith and worship. Equality - of status and of opportunity. Fraternity - assuring the dignity of the individual and the unity and integrity of the Nation. The ideals of liberty, equality and fraternity are often traced to the French Revolution. The word \"integrity\" was added by the 42nd Amendment.",
+          "articles": ["Preamble"]
+        },
+        {
+          "title": "Is the Preamble part of the Constitution?",
+          "body": "In the Berubari Union case (1960), the Supreme Court said the Preamble is not a part of the Constitution. In Kesavananda Bharati (1973), the Court changed its view and held that the Preamble is a part of the Constitution and helps interpret it. The Preamble can be amended, but not in a way that destroys the basic structure. It has been amended once, in 1976. It is not enforceable in a court of law on its own.",
+          "articles": ["Preamble", "Article 368"]
+        }
+      ],
+      "questions": [
+        { "id": "pre-1", "question": "With which words does the Preamble begin?", "options": ["We, the Citizens of India", "We, the People of India", "We, the Constituent Assembly", "India, that is Bharat"], "answerIndex": 1, "explanation": "The Preamble opens with \"WE, THE PEOPLE OF INDIA\", showing that the people are the source of the Constitution's authority." },
+        { "id": "pre-2", "question": "Which amendment added the words \"Socialist\" and \"Secular\" to the Preamble?", "options": ["24th Amendment", "44th Amendment", "42nd Amendment", "52nd Amendment"], "answerIndex": 2, "explanation": "The 42nd Amendment Act, 1976 added \"Socialist\", \"Secular\" and \"Integrity\" to the Preamble." },
+        { "id": "pre-3", "question": "Apart from \"Socialist\" and \"Secular\", which word did the 42nd Amendment add to the Preamble?", "options": ["Integrity", "Fraternity", "Sovereign", "Republic"], "answerIndex": 0, "explanation": "\"Unity of the Nation\" became \"unity and integrity of the Nation\" through the 42nd Amendment, 1976." },
+        { "id": "pre-4", "question": "On which date was the Constitution of India adopted by the Constituent Assembly?", "options": ["15 August 1947", "26 January 1950", "9 December 1946", "26 November 1949"], "answerIndex": 3, "explanation": "The Constitution was adopted on 26 November 1949, now observed as Constitution Day. This date is mentioned in the Preamble." },
+        { "id": "pre-5", "question": "When did the Constitution of India come fully into force?", "options": ["26 January 1950", "26 November 1949", "15 August 1947", "26 January 1949"], "answerIndex": 0, "explanation": "The Constitution came into force on 26 January 1950, which is celebrated as Republic Day." },
+        { "id": "pre-6", "question": "The Preamble is based on which document?", "options": ["The Government of India Act, 1935", "The Objectives Resolution moved by Jawaharlal Nehru", "The Nehru Report, 1928", "The Indian Independence Act, 1947"], "answerIndex": 1, "explanation": "Nehru moved the Objectives Resolution on 13 December 1946; it was adopted on 22 January 1947 and shaped the Preamble." },
+        { "id": "pre-7", "question": "In which case did the Supreme Court hold that the Preamble IS a part of the Constitution?", "options": ["Berubari Union case (1960)", "Golaknath case (1967)", "Kesavananda Bharati case (1973)", "Maneka Gandhi case (1978)"], "answerIndex": 2, "explanation": "Kesavananda Bharati (1973) held the Preamble is part of the Constitution, reversing the view taken in Berubari Union (1960)." },
+        { "id": "pre-8", "question": "What did the Supreme Court say about the Preamble in the Berubari Union case (1960)?", "options": ["It is not a part of the Constitution", "It is the basic structure itself", "It can never be amended", "It is enforceable in court"], "answerIndex": 0, "explanation": "In Berubari Union (1960) the Court held the Preamble is not part of the Constitution; this was later overruled in Kesavananda Bharati." },
+        { "id": "pre-9", "question": "Which three forms of justice does the Preamble mention?", "options": ["Civil, criminal and political", "Social, economic and political", "Social, legal and religious", "Economic, cultural and legal"], "answerIndex": 1, "explanation": "The Preamble secures to all citizens \"JUSTICE, social, economic and political\"." },
+        { "id": "pre-10", "question": "What does the word \"Republic\" in the Preamble mean?", "options": ["India has a written constitution", "India is ruled by Parliament", "India has no official religion", "The head of state is elected, not hereditary"], "answerIndex": 3, "explanation": "In a republic the head of state is elected. India's President is elected indirectly for a fixed term." },
+        { "id": "pre-11", "question": "The ideals of liberty, equality and fraternity in the Preamble are usually traced to which event?", "options": ["The French Revolution", "The Russian Revolution", "The American Civil War", "The Glorious Revolution of England"], "answerIndex": 0, "explanation": "Liberty, equality and fraternity were the watchwords of the French Revolution." },
+        { "id": "pre-12", "question": "Can a person go to court to enforce the Preamble by itself?", "options": ["Yes, like a Fundamental Right", "Yes, but only in the Supreme Court", "No, it is not enforceable in a court of law", "Only during a National Emergency"], "answerIndex": 2, "explanation": "The Preamble is non-justiciable. Courts use it to interpret the Constitution, but it cannot be enforced on its own." },
+        { "id": "pre-13", "question": "How many times has the Preamble been amended?", "options": ["Never", "Once", "Twice", "Three times"], "answerIndex": 1, "explanation": "The Preamble has been amended only once, by the 42nd Amendment Act, 1976." },
+        { "id": "pre-14", "question": "According to the Preamble, Fraternity assures the dignity of the individual and what else?", "options": ["Equality of opportunity", "Economic justice", "Freedom of religion", "The unity and integrity of the Nation"], "answerIndex": 3, "explanation": "The Preamble speaks of \"FRATERNITY assuring the dignity of the individual and the unity and integrity of the Nation\"." },
+        { "id": "pre-15", "question": "Which of these is NOT listed under Liberty in the Preamble?", "options": ["Thought", "Expression", "Property", "Worship"], "answerIndex": 2, "explanation": "The Preamble lists liberty of thought, expression, belief, faith and worship. Property is not mentioned." },
+        { "id": "pre-16", "question": "The Preamble promises equality of what?", "options": ["Status and opportunity", "Income and wealth", "Caste and religion", "Rights and duties"], "answerIndex": 0, "explanation": "The Preamble secures \"EQUALITY of status and of opportunity\"." },
+        { "id": "pre-17", "question": "Which word in the Preamble means India is free from external control and decides its own affairs?", "options": ["Democratic", "Republic", "Secular", "Sovereign"], "answerIndex": 3, "explanation": "Sovereign means India is independent and not subject to any external authority." }
+      ]
+    },
+    {
+      "id": "parts",
+      "title": "Parts & Schedules",
+      "subtitle": "How the Constitution is organised",
+      "icon": "🗂️",
+      "lessons": [
+        {
+          "title": "Making the Constitution",
+          "body": "The Constituent Assembly met for the first time on 9 December 1946. Dr Rajendra Prasad was elected its President, and Dr B.R. Ambedkar chaired the Drafting Committee. The Assembly took about two years, eleven months and eighteen days to complete the Constitution. When adopted, the Constitution had a Preamble, 395 Articles in 22 Parts, and 8 Schedules. It is one of the longest written constitutions in the world.",
+          "articles": ["Article 393", "Article 394"]
+        },
+        {
+          "title": "The key Parts",
+          "body": "Articles are grouped into Parts. Part I: the Union and its territory (Articles 1-4). Part II: Citizenship (5-11). Part III: Fundamental Rights (12-35). Part IV: Directive Principles (36-51). Part IVA: Fundamental Duties (51A). Part V: the Union government (52-151). Part VI: the States (152-237). Part IX: Panchayats. Part IXA: Municipalities. Part XV: Elections (324-329). Part XVIII: Emergency provisions (352-360). Part XX: Amendment (Article 368).",
+          "articles": ["Article 1", "Article 12", "Article 36", "Article 51A", "Article 368"]
+        },
+        {
+          "title": "Schedules 1 to 6",
+          "body": "Schedules are lists and tables attached to the Constitution. First Schedule: names of States and Union Territories. Second: salaries and allowances of the President, Governors, judges, the CAG and others. Third: forms of oaths and affirmations. Fourth: allocation of Rajya Sabha seats to States and Union Territories. Fifth: administration of Scheduled Areas and Scheduled Tribes. Sixth: administration of tribal areas in Assam, Meghalaya, Tripura and Mizoram.",
+          "articles": ["First to Sixth Schedules"]
+        },
+        {
+          "title": "Schedules 7 to 12",
+          "body": "Seventh Schedule: the Union, State and Concurrent Lists that divide law-making powers. Eighth: the 22 official languages. Ninth: laws protected from challenge, added by the 1st Amendment (1951) - though the Supreme Court in I.R. Coelho (2007) held laws added after 24 April 1973 can be reviewed. Tenth: anti-defection law, added by the 52nd Amendment (1985). Eleventh: 29 subjects for Panchayats (73rd Amendment). Twelfth: 18 subjects for Municipalities (74th Amendment).",
+          "articles": ["Seventh to Twelfth Schedules"]
+        },
+        {
+          "title": "Languages and the Seventh Schedule",
+          "body": "The Eighth Schedule originally listed 14 languages. It now lists 22; the 92nd Amendment (2003) added Bodo, Dogri, Maithili and Santhali. The Seventh Schedule's three lists decide who makes laws: Parliament for the Union List (e.g. defence, foreign affairs), States for the State List (e.g. police, public health), and both for the Concurrent List (e.g. education, marriage). The 42nd Amendment moved education and forests from the State List to the Concurrent List.",
+          "articles": ["Article 246", "Eighth Schedule", "Seventh Schedule"]
+        }
+      ],
+      "questions": [
+        { "id": "par-1", "question": "Which Schedule contains the anti-defection law?", "options": ["Eighth Schedule", "Ninth Schedule", "Tenth Schedule", "Eleventh Schedule"], "answerIndex": 2, "explanation": "The Tenth Schedule (anti-defection law) was added by the 52nd Amendment Act, 1985." },
+        { "id": "par-2", "question": "Which Schedule lists the official languages of India?", "options": ["Eighth Schedule", "Seventh Schedule", "Third Schedule", "Fourth Schedule"], "answerIndex": 0, "explanation": "The Eighth Schedule currently lists 22 languages." },
+        { "id": "par-3", "question": "The Union, State and Concurrent Lists are found in which Schedule?", "options": ["Fifth Schedule", "Sixth Schedule", "Ninth Schedule", "Seventh Schedule"], "answerIndex": 3, "explanation": "The Seventh Schedule divides legislative subjects into the Union, State and Concurrent Lists (read with Article 246)." },
+        { "id": "par-4", "question": "Which amendment added the Ninth Schedule?", "options": ["7th Amendment", "1st Amendment", "24th Amendment", "42nd Amendment"], "answerIndex": 1, "explanation": "The 1st Amendment Act, 1951 added the Ninth Schedule to protect land reform laws from court challenges." },
+        { "id": "par-5", "question": "Fundamental Rights are contained in which Part of the Constitution?", "options": ["Part II", "Part IV", "Part III", "Part V"], "answerIndex": 2, "explanation": "Part III (Articles 12 to 35) contains the Fundamental Rights." },
+        { "id": "par-6", "question": "Which Part deals with the procedure for amending the Constitution?", "options": ["Part XX", "Part XVIII", "Part XV", "Part XXII"], "answerIndex": 0, "explanation": "Part XX contains Article 368, the power and procedure to amend the Constitution." },
+        { "id": "par-7", "question": "Emergency provisions are found in which Part?", "options": ["Part XIV", "Part XV", "Part XX", "Part XVIII"], "answerIndex": 3, "explanation": "Part XVIII (Articles 352 to 360) deals with emergency provisions." },
+        { "id": "par-8", "question": "Who was the Chairman of the Drafting Committee of the Constitution?", "options": ["Dr Rajendra Prasad", "Dr B.R. Ambedkar", "Jawaharlal Nehru", "Sardar Vallabhbhai Patel"], "answerIndex": 1, "explanation": "Dr B.R. Ambedkar chaired the Drafting Committee. Dr Rajendra Prasad was President of the Constituent Assembly." },
+        { "id": "par-9", "question": "How many Schedules did the Constitution have when it was adopted?", "options": ["8", "10", "12", "6"], "answerIndex": 0, "explanation": "The original Constitution had 8 Schedules. Four more were added later, making 12." },
+        { "id": "par-10", "question": "The Eleventh Schedule, listing 29 subjects for Panchayats, was added by which amendment?", "options": ["74th Amendment", "61st Amendment", "73rd Amendment", "86th Amendment"], "answerIndex": 2, "explanation": "The 73rd Amendment Act, 1992 added Part IX and the Eleventh Schedule for Panchayati Raj." },
+        { "id": "par-11", "question": "Which Schedule lists the 18 subjects for Municipalities?", "options": ["Tenth Schedule", "Eleventh Schedule", "Ninth Schedule", "Twelfth Schedule"], "answerIndex": 3, "explanation": "The Twelfth Schedule was added by the 74th Amendment Act, 1992." },
+        { "id": "par-12", "question": "Forms of oaths and affirmations are given in which Schedule?", "options": ["Third Schedule", "Second Schedule", "Fourth Schedule", "First Schedule"], "answerIndex": 0, "explanation": "The Third Schedule contains forms of oaths and affirmations for ministers, legislators, judges and others." },
+        { "id": "par-13", "question": "The allocation of Rajya Sabha seats to States and Union Territories is in which Schedule?", "options": ["Second Schedule", "Fourth Schedule", "Fifth Schedule", "Seventh Schedule"], "answerIndex": 1, "explanation": "The Fourth Schedule allocates Rajya Sabha seats." },
+        { "id": "par-14", "question": "The Sixth Schedule deals with tribal areas in which group of states?", "options": ["Assam, Meghalaya, Tripura and Mizoram", "Jharkhand, Chhattisgarh, Odisha and Bihar", "Sikkim, Nagaland, Manipur and Arunachal Pradesh", "Madhya Pradesh, Gujarat, Rajasthan and Maharashtra"], "answerIndex": 0, "explanation": "The Sixth Schedule covers tribal areas in Assam, Meghalaya, Tripura and Mizoram, through autonomous district councils." },
+        { "id": "par-15", "question": "Fundamental Duties are found in which Part?", "options": ["Part III", "Part IV", "Part V", "Part IVA"], "answerIndex": 3, "explanation": "Part IVA, with a single Article 51A, was added by the 42nd Amendment, 1976." },
+        { "id": "par-16", "question": "Citizenship is dealt with in which Part of the Constitution?", "options": ["Part I", "Part II", "Part III", "Part VI"], "answerIndex": 1, "explanation": "Part II (Articles 5 to 11) deals with citizenship." },
+        { "id": "par-17", "question": "Which amendment added Bodo, Dogri, Maithili and Santhali to the Eighth Schedule?", "options": ["71st Amendment", "21st Amendment", "92nd Amendment", "100th Amendment"], "answerIndex": 2, "explanation": "The 92nd Amendment Act, 2003 added these four languages, bringing the total to 22." }
+      ]
+    },
+    {
+      "id": "fr",
+      "title": "Fundamental Rights",
+      "subtitle": "Part III: Articles 12 to 35",
+      "icon": "⚖️",
+      "lessons": [
+        {
+          "title": "Six groups of rights",
+          "body": "Part III guarantees Fundamental Rights that can be enforced in court. They fall into six groups: Right to Equality (Articles 14-18), Right to Freedom (19-22), Right against Exploitation (23-24), Right to Freedom of Religion (25-28), Cultural and Educational Rights (29-30), and Right to Constitutional Remedies (32). The Right to Property was originally a Fundamental Right but the 44th Amendment (1978) removed it; it is now a legal right under Article 300A.",
+          "articles": ["Articles 12-35", "Article 300A"]
+        },
+        {
+          "title": "Right to Equality (14-18)",
+          "body": "Article 14: equality before the law and equal protection of the laws for every person. Article 15: no discrimination on grounds only of religion, race, caste, sex or place of birth. Article 16: equality of opportunity in public employment. Article 17: abolishes untouchability and forbids its practice in any form. Article 18: abolishes titles, except military and academic distinctions. Article 13 says laws that violate Fundamental Rights are void - the basis of judicial review.",
+          "articles": ["Article 13", "Article 14", "Article 15", "Article 16", "Article 17", "Article 18"]
+        },
+        {
+          "title": "Right to Freedom (19-22)",
+          "body": "Article 19 gives citizens six freedoms: speech and expression; assembling peacefully without arms; forming associations, unions or co-operative societies; moving freely throughout India; residing and settling anywhere in India; and practising any profession, trade or business. These are subject to reasonable restrictions. Article 20 protects against retrospective criminal laws, double punishment and self-incrimination. Article 21 protects life and personal liberty. Article 21A gives free education to children aged 6-14. Article 22 protects against arbitrary arrest.",
+          "articles": ["Article 19", "Article 20", "Article 21", "Article 21A", "Article 22"]
+        },
+        {
+          "title": "Exploitation, religion, culture",
+          "body": "Article 23 bans human trafficking and forced labour (begar). Article 24 bans employing children below 14 in factories, mines or other hazardous work. Articles 25-28 protect freedom of conscience and the right to profess, practise and propagate religion, let religious groups manage their affairs, and bar religious instruction in fully state-funded institutions. Article 29 protects the language, script and culture of any section of citizens. Article 30 lets minorities set up and run educational institutions.",
+          "articles": ["Article 23", "Article 24", "Articles 25-28", "Article 29", "Article 30"]
+        },
+        {
+          "title": "Article 32 and writs",
+          "body": "Article 32 lets a person go directly to the Supreme Court if a Fundamental Right is violated. Dr B.R. Ambedkar called it the \"heart and soul\" of the Constitution. Courts can issue five writs: habeas corpus (produce a detained person), mandamus (order an official to do a duty), prohibition (stop a lower court exceeding jurisdiction), certiorari (quash a lower court's order) and quo warranto (question a person's right to hold public office). High Courts issue writs under Article 226.",
+          "articles": ["Article 32", "Article 226"]
+        },
+        {
+          "title": "Rights during emergency",
+          "body": "Some rights are available only to citizens, such as Articles 15, 16, 19, 29 and 30. Others, like Articles 14 and 21, protect every person, including foreigners. During a National Emergency, the freedoms in Article 19 can be suspended when the emergency is declared on grounds of war or external aggression. After the 44th Amendment, the rights under Articles 20 and 21 cannot be suspended even during an emergency.",
+          "articles": ["Article 358", "Article 359", "44th Amendment"]
+        }
+      ],
+      "questions": [
+        { "id": "fr-1", "question": "Which Article guarantees equality before the law and equal protection of the laws?", "options": ["Article 14", "Article 15", "Article 16", "Article 19"], "answerIndex": 0, "explanation": "Article 14 guarantees equality before the law and equal protection of the laws to every person in India." },
+        { "id": "fr-2", "question": "Which Article abolishes untouchability?", "options": ["Article 15", "Article 18", "Article 17", "Article 23"], "answerIndex": 2, "explanation": "Article 17 abolishes untouchability and forbids its practice in any form." },
+        { "id": "fr-3", "question": "Dr B.R. Ambedkar called which Article the \"heart and soul\" of the Constitution?", "options": ["Article 14", "Article 21", "Article 368", "Article 32"], "answerIndex": 3, "explanation": "Article 32, the right to constitutional remedies, lets people approach the Supreme Court directly to enforce Fundamental Rights." },
+        { "id": "fr-4", "question": "Which writ is used to order the release of a person who is unlawfully detained?", "options": ["Mandamus", "Habeas corpus", "Certiorari", "Quo warranto"], "answerIndex": 1, "explanation": "Habeas corpus means \"to have the body\"; it requires the detaining authority to produce the person before the court." },
+        { "id": "fr-5", "question": "The Right to Property was removed from the list of Fundamental Rights by which amendment?", "options": ["42nd Amendment", "24th Amendment", "44th Amendment", "1st Amendment"], "answerIndex": 2, "explanation": "The 44th Amendment Act, 1978 removed Articles 19(1)(f) and 31; property is now a legal right under Article 300A." },
+        { "id": "fr-6", "question": "Article 21A, the right to education, applies to children of which age group?", "options": ["6 to 14 years", "3 to 10 years", "5 to 15 years", "Below 18 years"], "answerIndex": 0, "explanation": "Article 21A, added by the 86th Amendment Act, 2002, provides free and compulsory education to children aged 6 to 14." },
+        { "id": "fr-7", "question": "Article 24 prohibits employing children below what age in factories, mines or hazardous work?", "options": ["12 years", "16 years", "18 years", "14 years"], "answerIndex": 3, "explanation": "Article 24 prohibits employment of children below 14 years in factories, mines or other hazardous employment." },
+        { "id": "fr-8", "question": "Which writ asks a person by what authority they hold a public office?", "options": ["Prohibition", "Mandamus", "Quo warranto", "Habeas corpus"], "answerIndex": 2, "explanation": "Quo warranto means \"by what authority\"; it prevents illegal occupation of public offices." },
+        { "id": "fr-9", "question": "How many freedoms does Article 19(1) currently guarantee to citizens?", "options": ["Five", "Six", "Seven", "Eight"], "answerIndex": 1, "explanation": "Article 19(1) now has six freedoms. There were seven until the 44th Amendment removed the right to property (19(1)(f))." },
+        { "id": "fr-10", "question": "Which Article protects the right of minorities to establish and administer educational institutions?", "options": ["Article 30", "Article 29", "Article 26", "Article 28"], "answerIndex": 0, "explanation": "Article 30 gives religious and linguistic minorities the right to establish and administer educational institutions of their choice." },
+        { "id": "fr-11", "question": "Which Article declares laws inconsistent with Fundamental Rights to be void?", "options": ["Article 12", "Article 32", "Article 226", "Article 13"], "answerIndex": 3, "explanation": "Article 13 makes laws that take away or abridge Fundamental Rights void to the extent of the inconsistency." },
+        { "id": "fr-12", "question": "After the 44th Amendment, which rights cannot be suspended even during a National Emergency?", "options": ["Articles 14 and 19", "Articles 20 and 21", "Articles 25 and 26", "Articles 29 and 30"], "answerIndex": 1, "explanation": "The 44th Amendment (1978) ensured the rights under Articles 20 and 21 cannot be suspended under Article 359." },
+        { "id": "fr-13", "question": "The right to privacy was declared a Fundamental Right in which case?", "options": ["Maneka Gandhi (1978)", "Kesavananda Bharati (1973)", "K.S. Puttaswamy (2017)", "Olga Tellis (1985)"], "answerIndex": 2, "explanation": "A nine-judge bench in Justice K.S. Puttaswamy v. Union of India (2017) held privacy is protected under Article 21 and Part III." },
+        { "id": "fr-14", "question": "Article 15 prohibits discrimination on which grounds?", "options": ["Religion, race, caste, sex or place of birth", "Income, education or occupation", "Language, region or political opinion", "Age, disability or marital status"], "answerIndex": 0, "explanation": "Article 15 forbids discrimination by the State on grounds only of religion, race, caste, sex, place of birth or any of them." },
+        { "id": "fr-15", "question": "Which Article prohibits traffic in human beings and forced labour?", "options": ["Article 21", "Article 24", "Article 22", "Article 23"], "answerIndex": 3, "explanation": "Article 23 prohibits trafficking in human beings, begar and other forms of forced labour." },
+        { "id": "fr-16", "question": "Which of these Fundamental Rights is available to foreigners as well as citizens?", "options": ["Article 19 freedoms", "Article 21 right to life and personal liberty", "Article 16 equality in public employment", "Article 29 cultural rights"], "answerIndex": 1, "explanation": "Article 21 protects \"any person\", so it covers foreigners too. Articles 15, 16, 19, 29 and 30 are for citizens only." },
+        { "id": "fr-17", "question": "Under which Article can High Courts issue writs?", "options": ["Article 32", "Article 136", "Article 226", "Article 143"], "answerIndex": 2, "explanation": "Article 226 empowers High Courts to issue writs for Fundamental Rights and also \"for any other purpose\"." },
+        { "id": "fr-18", "question": "Article 20 gives protection against which of the following?", "options": ["Being punished twice for the same offence", "Arrest without a warrant in all cases", "Loss of property", "Transfer of government jobs"], "answerIndex": 0, "explanation": "Article 20 protects against ex post facto criminal laws, double jeopardy and compelled self-incrimination." }
+      ]
+    },
+    {
+      "id": "dpsp",
+      "title": "Directive Principles",
+      "subtitle": "Part IV: Articles 36 to 51",
+      "icon": "🧭",
+      "lessons": [
+        {
+          "title": "What are Directive Principles?",
+          "body": "Directive Principles of State Policy (DPSPs) are guidelines the government must keep in mind while making laws and policies. The idea was borrowed from the Irish Constitution. Article 37 says they cannot be enforced by any court, but they are \"fundamental in the governance of the country\" and the State has a duty to apply them in making laws. Together they aim to build a welfare state and achieve social and economic justice.",
+          "articles": ["Article 36", "Article 37"]
+        },
+        {
+          "title": "Socialist principles",
+          "body": "Article 38 asks the State to secure a social order based on justice and to reduce inequalities. Article 39 includes adequate means of livelihood for all, preventing concentration of wealth, and equal pay for equal work for men and women. Article 39A (added in 1976) provides equal justice and free legal aid. Article 41 covers the right to work, education and public assistance in certain cases. Article 42 provides just and humane working conditions and maternity relief. Article 43 asks for a living wage.",
+          "articles": ["Article 38", "Article 39", "Article 39A", "Article 41", "Article 42", "Article 43"]
+        },
+        {
+          "title": "Gandhian principles",
+          "body": "Some DPSPs reflect Mahatma Gandhi's ideas. Article 40 asks the State to organise village panchayats as units of self-government. Article 43 promotes cottage industries in rural areas. Article 46 promotes the educational and economic interests of Scheduled Castes, Scheduled Tribes and other weaker sections. Article 47 asks for better nutrition and public health and prohibition of intoxicating drinks and harmful drugs. Article 48 asks the State to prohibit the slaughter of cows and calves.",
+          "articles": ["Article 40", "Article 43", "Article 46", "Article 47", "Article 48"]
+        },
+        {
+          "title": "Liberal-intellectual principles",
+          "body": "Article 44 asks the State to try to secure a Uniform Civil Code for all citizens. Article 45 provides early childhood care and education for children below six. Article 48 also covers organising agriculture and animal husbandry on modern lines. Article 48A (added in 1976) protects the environment, forests and wildlife. Article 49 protects monuments of national importance. Article 50 separates the judiciary from the executive. Article 51 promotes international peace and security.",
+          "articles": ["Article 44", "Article 45", "Article 48A", "Article 49", "Article 50", "Article 51"]
+        },
+        {
+          "title": "DPSPs vs Fundamental Rights",
+          "body": "Fundamental Rights can be enforced in court; DPSPs cannot. In State of Madras v. Champakam Dorairajan (1951), the Supreme Court said DPSPs must give way to Fundamental Rights. Later, the courts preferred balance. In Minerva Mills (1980), the Court held that harmony and balance between Fundamental Rights and Directive Principles is part of the basic structure. The 42nd Amendment (1976) added Articles 39A, 43A and 48A, and the 97th Amendment (2011) added Article 43B on co-operative societies.",
+          "articles": ["Article 31C", "Article 43A", "Article 43B"]
+        }
+      ],
+      "questions": [
+        { "id": "dp-1", "question": "The idea of Directive Principles was borrowed from the constitution of which country?", "options": ["USA", "Ireland", "Canada", "Australia"], "answerIndex": 1, "explanation": "The DPSPs were inspired by the Directive Principles of Social Policy in the Irish Constitution." },
+        { "id": "dp-2", "question": "Which Article says DPSPs are not enforceable by any court but are fundamental in governance?", "options": ["Article 36", "Article 38", "Article 37", "Article 51"], "answerIndex": 2, "explanation": "Article 37 makes DPSPs non-justiciable but says the State must apply them in making laws." },
+        { "id": "dp-3", "question": "Which Article directs the State to secure a Uniform Civil Code?", "options": ["Article 44", "Article 45", "Article 48", "Article 40"], "answerIndex": 0, "explanation": "Article 44: the State shall endeavour to secure for citizens a Uniform Civil Code throughout India." },
+        { "id": "dp-4", "question": "Which Article directs the State to organise village panchayats?", "options": ["Article 43", "Article 46", "Article 47", "Article 40"], "answerIndex": 3, "explanation": "Article 40 asks the State to organise village panchayats as units of self-government, a Gandhian principle." },
+        { "id": "dp-5", "question": "Equal pay for equal work for both men and women is a Directive Principle under which Article?", "options": ["Article 39(d)", "Article 41", "Article 42", "Article 14"], "answerIndex": 0, "explanation": "Article 39(d) directs the State to secure equal pay for equal work for both men and women." },
+        { "id": "dp-6", "question": "Article 39A, added by the 42nd Amendment, deals with what?", "options": ["Living wage for workers", "Protection of the environment", "Equal justice and free legal aid", "Uniform Civil Code"], "answerIndex": 2, "explanation": "Article 39A directs the State to ensure equal justice and provide free legal aid." },
+        { "id": "dp-7", "question": "Which Article asks the State to protect and improve the environment and safeguard forests and wildlife?", "options": ["Article 48", "Article 48A", "Article 49", "Article 51A(g)"], "answerIndex": 1, "explanation": "Article 48A, added by the 42nd Amendment (1976), is the DPSP on environment. Article 51A(g) is the related Fundamental Duty." },
+        { "id": "dp-8", "question": "Separation of the judiciary from the executive is directed by which Article?", "options": ["Article 49", "Article 51", "Article 47", "Article 50"], "answerIndex": 3, "explanation": "Article 50 directs the State to separate the judiciary from the executive in the public services of the State." },
+        { "id": "dp-9", "question": "Prohibition of intoxicating drinks and drugs injurious to health is mentioned in which Article?", "options": ["Article 47", "Article 43", "Article 46", "Article 42"], "answerIndex": 0, "explanation": "Article 47 deals with nutrition, standard of living, public health and prohibition of intoxicating drinks and harmful drugs." },
+        { "id": "dp-10", "question": "In which case did the Supreme Court hold that harmony between Fundamental Rights and DPSPs is part of the basic structure?", "options": ["Golaknath (1967)", "Champakam Dorairajan (1951)", "Minerva Mills (1980)", "Maneka Gandhi (1978)"], "answerIndex": 2, "explanation": "In Minerva Mills (1980), the Court held that the balance between Parts III and IV is part of the basic structure." },
+        { "id": "dp-11", "question": "Which Article promotes international peace and security?", "options": ["Article 50", "Article 51", "Article 49", "Article 253"], "answerIndex": 1, "explanation": "Article 51 asks the State to promote international peace, maintain just relations between nations and respect international law." },
+        { "id": "dp-12", "question": "Which amendment added Article 43B on promoting co-operative societies?", "options": ["73rd Amendment", "86th Amendment", "42nd Amendment", "97th Amendment"], "answerIndex": 3, "explanation": "The 97th Amendment Act, 2011 added Article 43B and Part IXB on co-operative societies." },
+        { "id": "dp-13", "question": "After the 86th Amendment, Article 45 deals with what?", "options": ["Early childhood care and education for children below six", "Free education for children aged 6 to 14", "Higher education for all", "Adult literacy"], "answerIndex": 0, "explanation": "The 86th Amendment moved the 6-14 education right to Article 21A and changed Article 45 to early childhood care for children below six." },
+        { "id": "dp-14", "question": "Which of these is a Gandhian Directive Principle?", "options": ["Uniform Civil Code", "Promotion of cottage industries in rural areas", "Separation of judiciary from executive", "International peace"], "answerIndex": 1, "explanation": "Article 43 promotes cottage industries in rural areas, reflecting Gandhian ideals." },
+        { "id": "dp-15", "question": "Protecting monuments and places of national importance is covered by which Article?", "options": ["Article 51A(f)", "Article 48A", "Article 49", "Article 29"], "answerIndex": 2, "explanation": "Article 49 obliges the State to protect monuments, places and objects of artistic or historic interest of national importance." },
+        { "id": "dp-16", "question": "Workers' participation in the management of industries (Article 43A) was added by which amendment?", "options": ["42nd Amendment", "44th Amendment", "1st Amendment", "97th Amendment"], "answerIndex": 0, "explanation": "Article 43A was inserted by the 42nd Amendment Act, 1976." },
+        { "id": "dp-17", "question": "Directive Principles are contained in which Part of the Constitution?", "options": ["Part III", "Part IVA", "Part V", "Part IV"], "answerIndex": 3, "explanation": "Part IV (Articles 36 to 51) contains the Directive Principles of State Policy." }
+      ]
+    },
+    {
+      "id": "duties",
+      "title": "Fundamental Duties",
+      "subtitle": "Part IVA: Article 51A",
+      "icon": "🤝",
+      "lessons": [
+        {
+          "title": "How duties were added",
+          "body": "The original Constitution had no list of duties. In 1976 the Swaran Singh Committee recommended adding them, and the 42nd Amendment inserted Part IVA with a single Article, 51A, listing ten Fundamental Duties. The idea was inspired by the Constitution of the former USSR. The 86th Amendment (2002) added an eleventh duty. Fundamental Duties apply only to citizens, not to foreigners.",
+          "articles": ["Article 51A", "42nd Amendment", "86th Amendment"]
+        },
+        {
+          "title": "Duties (a) to (e)",
+          "body": "Every citizen should: (a) abide by the Constitution and respect its ideals and institutions, the National Flag and the National Anthem; (b) cherish and follow the noble ideals of the freedom struggle; (c) uphold and protect the sovereignty, unity and integrity of India; (d) defend the country and render national service when called upon; (e) promote harmony and brotherhood among all people across religious, linguistic and regional diversities, and renounce practices derogatory to the dignity of women.",
+          "articles": ["Article 51A(a)-(e)"]
+        },
+        {
+          "title": "Duties (f) to (k)",
+          "body": "Every citizen should also: (f) value and preserve India's rich composite culture; (g) protect and improve the natural environment, including forests, lakes, rivers and wildlife, and have compassion for living creatures; (h) develop scientific temper, humanism and a spirit of inquiry and reform; (i) safeguard public property and abjure violence; (j) strive towards excellence in all individual and collective activity; (k) if a parent or guardian, provide opportunities for education to their child aged 6 to 14.",
+          "articles": ["Article 51A(f)-(k)"]
+        },
+        {
+          "title": "Can duties be enforced?",
+          "body": "Fundamental Duties are non-justiciable: no court can directly punish a person for not performing them. However, Parliament can enforce them through ordinary laws. For example, the Prevention of Insults to National Honour Act, 1971 punishes disrespect to the National Flag and Anthem. Courts also use the duties to interpret laws and judge whether a law is reasonable. The Justice J.S. Verma Committee (1999) studied how the duties could be put into practice.",
+          "articles": ["Article 51A"]
+        }
+      ],
+      "questions": [
+        { "id": "fd-1", "question": "Which Article lists the Fundamental Duties?", "options": ["Article 51", "Article 51A", "Article 50", "Article 32A"], "answerIndex": 1, "explanation": "Article 51A, the only Article in Part IVA, lists the Fundamental Duties." },
+        { "id": "fd-2", "question": "Which amendment added Fundamental Duties to the Constitution?", "options": ["42nd Amendment, 1976", "44th Amendment, 1978", "86th Amendment, 2002", "1st Amendment, 1951"], "answerIndex": 0, "explanation": "The 42nd Amendment Act, 1976 added Part IVA with ten Fundamental Duties." },
+        { "id": "fd-3", "question": "Fundamental Duties were added on the recommendation of which committee?", "options": ["Sarkaria Commission", "Verma Committee", "Swaran Singh Committee", "Punchhi Commission"], "answerIndex": 2, "explanation": "The Sardar Swaran Singh Committee (1976) recommended including Fundamental Duties." },
+        { "id": "fd-4", "question": "How many Fundamental Duties are there today?", "options": ["10", "12", "9", "11"], "answerIndex": 3, "explanation": "There are 11 duties: ten from 1976 and one added by the 86th Amendment in 2002." },
+        { "id": "fd-5", "question": "The eleventh Fundamental Duty, added in 2002, concerns what?", "options": ["Protecting the environment", "Parents providing educational opportunities to children aged 6 to 14", "Voting in elections", "Paying taxes"], "answerIndex": 1, "explanation": "Article 51A(k), added by the 86th Amendment, asks parents or guardians to provide education opportunities to children aged 6-14." },
+        { "id": "fd-6", "question": "The concept of Fundamental Duties was inspired by the constitution of which country?", "options": ["USSR", "USA", "UK", "Japan"], "answerIndex": 0, "explanation": "The Fundamental Duties were inspired by the Constitution of the former Soviet Union (USSR)." },
+        { "id": "fd-7", "question": "To whom do Fundamental Duties apply?", "options": ["All persons in India", "Only government employees", "Only citizens", "Only adults above 18"], "answerIndex": 2, "explanation": "Article 51A begins \"It shall be the duty of every citizen of India\", so the duties apply only to citizens." },
+        { "id": "fd-8", "question": "Developing scientific temper, humanism and the spirit of inquiry is which Fundamental Duty?", "options": ["Article 51A(f)", "Article 51A(g)", "Article 51A(j)", "Article 51A(h)"], "answerIndex": 3, "explanation": "Article 51A(h) asks citizens to develop scientific temper, humanism and the spirit of inquiry and reform." },
+        { "id": "fd-9", "question": "Protecting and improving the natural environment is listed under which clause of Article 51A?", "options": ["Clause (g)", "Clause (c)", "Clause (e)", "Clause (i)"], "answerIndex": 0, "explanation": "Article 51A(g): protect and improve the natural environment including forests, lakes, rivers and wildlife." },
+        { "id": "fd-10", "question": "Are Fundamental Duties directly enforceable in a court of law?", "options": ["Yes, through writs", "No, they are non-justiciable, though laws can enforce them", "Yes, but only in High Courts", "Only during an emergency"], "answerIndex": 1, "explanation": "Duties are not directly enforceable, but Parliament can make laws to enforce them and courts use them for interpretation." },
+        { "id": "fd-11", "question": "Which of these is NOT a Fundamental Duty?", "options": ["Safeguard public property", "Respect the National Flag", "Vote in every election", "Strive towards excellence"], "answerIndex": 2, "explanation": "Voting is not listed in Article 51A. The other three are duties under clauses (i), (a) and (j)." },
+        { "id": "fd-12", "question": "Renouncing practices derogatory to the dignity of women is part of which duty?", "options": ["Article 51A(e)", "Article 51A(b)", "Article 51A(d)", "Article 51A(k)"], "answerIndex": 0, "explanation": "Article 51A(e) asks citizens to promote harmony and renounce practices derogatory to the dignity of women." },
+        { "id": "fd-13", "question": "Which committee, headed by Justice J.S. Verma in 1999, studied how to operationalise Fundamental Duties?", "options": ["Swaran Singh Committee", "Sarkaria Commission", "Venkatachaliah Commission", "Verma Committee"], "answerIndex": 3, "explanation": "The Justice J.S. Verma Committee (1999) identified laws that already help enforce some Fundamental Duties." },
+        { "id": "fd-14", "question": "Which law punishes insulting the National Flag and National Anthem, supporting Article 51A(a)?", "options": ["Indian Penal Code, 1860", "Prevention of Insults to National Honour Act, 1971", "Emblems and Names Act, 1950", "Official Secrets Act, 1923"], "answerIndex": 1, "explanation": "The Prevention of Insults to National Honour Act, 1971 penalises disrespect to the Flag, Anthem and Constitution." },
+        { "id": "fd-15", "question": "Cherishing the noble ideals of the national struggle for freedom is which duty?", "options": ["Article 51A(a)", "Article 51A(c)", "Article 51A(b)", "Article 51A(f)"], "answerIndex": 2, "explanation": "Article 51A(b): cherish and follow the noble ideals which inspired the national struggle for freedom." },
+        { "id": "fd-16", "question": "How many Fundamental Duties were added by the 42nd Amendment in 1976?", "options": ["Ten", "Eight", "Eleven", "Twelve"], "answerIndex": 0, "explanation": "The 42nd Amendment added ten duties; the eleventh came with the 86th Amendment in 2002." }
+      ]
+    },
+    {
+      "id": "union",
+      "title": "Union Government",
+      "subtitle": "President, Prime Minister and Parliament",
+      "icon": "🏛️",
+      "lessons": [
+        {
+          "title": "The President",
+          "body": "Article 52 says there shall be a President of India, and Article 53 vests the executive power of the Union in the President. The President is elected indirectly by an electoral college of elected members of both Houses of Parliament and elected members of state Legislative Assemblies, including Delhi and Puducherry (Article 54). The term is five years (Article 56) and the minimum age is 35. The President can be removed by impeachment for \"violation of the Constitution\" (Article 61).",
+          "articles": ["Article 52", "Article 53", "Article 54", "Article 56", "Article 61"]
+        },
+        {
+          "title": "President's key powers",
+          "body": "The President acts on the aid and advice of the Council of Ministers (Article 74). The 42nd Amendment made this advice binding, and the 44th Amendment allowed the President to send it back once for reconsideration. Important powers include granting pardons (Article 72), issuing ordinances when Parliament is not in session (Article 123), summoning and proroguing Parliament, and declaring emergencies. The Vice-President (Article 63) is the ex-officio Chairman of the Rajya Sabha (Article 64).",
+          "articles": ["Article 63", "Article 64", "Article 72", "Article 74", "Article 123"]
+        },
+        {
+          "title": "Prime Minister and Council of Ministers",
+          "body": "The Prime Minister is appointed by the President, and other ministers are appointed on the PM's advice (Article 75). The Council of Ministers is collectively responsible to the Lok Sabha: if it loses the confidence of the Lok Sabha, it must resign. The 91st Amendment (2003) limits the total number of ministers, including the PM, to 15% of the Lok Sabha's strength. The Attorney General (Article 76) is the government's chief legal adviser.",
+          "articles": ["Article 74", "Article 75", "Article 76"]
+        },
+        {
+          "title": "Parliament",
+          "body": "Parliament consists of the President, the Rajya Sabha (Council of States) and the Lok Sabha (House of the People), under Article 79. The Rajya Sabha can have up to 250 members, of whom 12 are nominated by the President; it is a permanent House, with one-third of members retiring every two years and each member serving six years. The Lok Sabha can have up to 550 elected members and normally lasts five years (Article 83). Minimum ages: 25 for Lok Sabha, 30 for Rajya Sabha.",
+          "articles": ["Article 79", "Article 80", "Article 81", "Article 83", "Article 84"]
+        },
+        {
+          "title": "How laws and budgets pass",
+          "body": "An ordinary bill must pass both Houses. If they disagree, the President can call a joint sitting, presided over by the Lok Sabha Speaker (Article 108). Joint sittings cannot be held for Money Bills or Constitution amendment bills. A Money Bill (Article 110) can be introduced only in the Lok Sabha, and the Speaker decides whether a bill is a Money Bill. The Rajya Sabha can only recommend changes within 14 days. The annual budget is the Annual Financial Statement (Article 112).",
+          "articles": ["Article 107", "Article 108", "Article 109", "Article 110", "Article 112"]
+        }
+      ],
+      "questions": [
+        { "id": "un-1", "question": "Which Article vests the executive power of the Union in the President?", "options": ["Article 52", "Article 53", "Article 74", "Article 79"], "answerIndex": 1, "explanation": "Article 52 creates the office of President; Article 53 vests the executive power of the Union in the President." },
+        { "id": "un-2", "question": "What is the minimum age to be elected President of India?", "options": ["25 years", "30 years", "35 years", "40 years"], "answerIndex": 2, "explanation": "Article 58 requires the President to have completed 35 years of age." },
+        { "id": "un-3", "question": "On what ground can the President be impeached?", "options": ["Violation of the Constitution", "Proved misbehaviour", "Loss of majority in Lok Sabha", "Incapacity only"], "answerIndex": 0, "explanation": "Under Article 61, the President can be impeached only for \"violation of the Constitution\"." },
+        { "id": "un-4", "question": "Who is the ex-officio Chairman of the Rajya Sabha?", "options": ["The Speaker", "The Prime Minister", "The President", "The Vice-President"], "answerIndex": 3, "explanation": "Article 64: the Vice-President is the ex-officio Chairman of the Council of States (Rajya Sabha)." },
+        { "id": "un-5", "question": "The Council of Ministers is collectively responsible to which body?", "options": ["The President", "The Lok Sabha", "The Rajya Sabha", "Parliament as a whole"], "answerIndex": 1, "explanation": "Article 75(3) makes the Council of Ministers collectively responsible to the House of the People (Lok Sabha)." },
+        { "id": "un-6", "question": "Which Article empowers the President to issue ordinances?", "options": ["Article 123", "Article 213", "Article 72", "Article 356"], "answerIndex": 0, "explanation": "Article 123 lets the President promulgate ordinances when Parliament is not in session. Article 213 is the Governor's equivalent." },
+        { "id": "un-7", "question": "Who presides over a joint sitting of the two Houses of Parliament?", "options": ["The President", "The Vice-President", "The Speaker of the Lok Sabha", "The Prime Minister"], "answerIndex": 2, "explanation": "Under Article 118(4), the Speaker of the Lok Sabha presides over a joint sitting called under Article 108." },
+        { "id": "un-8", "question": "A Money Bill can be introduced only in which House?", "options": ["Rajya Sabha", "Either House", "A joint sitting", "Lok Sabha"], "answerIndex": 3, "explanation": "Article 109: a Money Bill cannot be introduced in the Rajya Sabha. Article 117 also requires the President's recommendation." },
+        { "id": "un-9", "question": "Within how many days must the Rajya Sabha return a Money Bill with its recommendations?", "options": ["14 days", "30 days", "6 months", "7 days"], "answerIndex": 0, "explanation": "Under Article 109, the Rajya Sabha must return a Money Bill within 14 days; otherwise it is deemed passed." },
+        { "id": "un-10", "question": "How many members of the Rajya Sabha are nominated by the President?", "options": ["2", "12", "10", "14"], "answerIndex": 1, "explanation": "Article 80 allows the President to nominate 12 members with special knowledge of literature, science, art or social service." },
+        { "id": "un-11", "question": "Which amendment limited the size of the Council of Ministers to 15% of the Lok Sabha's strength?", "options": ["42nd Amendment", "52nd Amendment", "91st Amendment", "61st Amendment"], "answerIndex": 2, "explanation": "The 91st Amendment Act, 2003 capped the Council of Ministers at 15% of the total members of the Lok Sabha." },
+        { "id": "un-12", "question": "The President's power to grant pardons is in which Article?", "options": ["Article 161", "Article 123", "Article 143", "Article 72"], "answerIndex": 3, "explanation": "Article 72 empowers the President to grant pardons, reprieves, respites or remissions of punishment." },
+        { "id": "un-13", "question": "What is the term of a member of the Rajya Sabha?", "options": ["Six years", "Five years", "Four years", "Until the House is dissolved"], "answerIndex": 0, "explanation": "Rajya Sabha members serve six years; the House is never dissolved, and one-third of members retire every two years (Article 83)." },
+        { "id": "un-14", "question": "Who decides whether a bill is a Money Bill?", "options": ["The President", "The Speaker of the Lok Sabha", "The Finance Minister", "The Chairman of the Rajya Sabha"], "answerIndex": 1, "explanation": "Under Article 110(3), the Speaker's decision on whether a bill is a Money Bill is final." },
+        { "id": "un-15", "question": "Who is the chief legal adviser to the Government of India?", "options": ["The Chief Justice of India", "The Law Minister", "The Attorney General", "The Solicitor General"], "answerIndex": 2, "explanation": "Article 76 creates the office of the Attorney General, the Union government's chief legal adviser." },
+        { "id": "un-16", "question": "Which Article says Parliament consists of the President and two Houses?", "options": ["Article 79", "Article 81", "Article 52", "Article 368"], "answerIndex": 0, "explanation": "Article 79: Parliament consists of the President and two Houses - the Council of States and the House of the People." },
+        { "id": "un-17", "question": "The annual Union Budget is called what in the Constitution?", "options": ["Finance Bill", "Appropriation Account", "Consolidated Fund Statement", "Annual Financial Statement"], "answerIndex": 3, "explanation": "Article 112 calls the budget the \"annual financial statement\"." }
+      ]
+    },
+    {
+      "id": "state",
+      "title": "States & Judiciary",
+      "subtitle": "Governors, High Courts and the Supreme Court",
+      "icon": "🏙️",
+      "lessons": [
+        {
+          "title": "The Governor",
+          "body": "Each State has a Governor (Article 153), appointed by the President (Article 155). The Governor holds office during the pleasure of the President, normally for five years (Article 156), and must be at least 35. One person can be Governor of two or more States. The Governor can issue ordinances (Article 213), grant pardons for state-law offences (Article 161), and may reserve certain bills for the President's consideration (Article 200). The Governor acts on ministerial advice except where discretion is allowed (Article 163).",
+          "articles": ["Article 153", "Article 155", "Article 156", "Article 161", "Article 163", "Article 213"]
+        },
+        {
+          "title": "Chief Minister and Legislature",
+          "body": "The Governor appoints the Chief Minister and, on the CM's advice, other ministers (Article 164). The state Council of Ministers is collectively responsible to the Legislative Assembly. Every State has a Legislative Assembly; a few also have a Legislative Council, which Parliament can create or abolish when the Assembly passes a resolution by special majority (Article 169). The Advocate General (Article 165) is the state's chief law officer.",
+          "articles": ["Article 164", "Article 165", "Article 168", "Article 169"]
+        },
+        {
+          "title": "Supreme Court and High Courts",
+          "body": "India has a single, integrated judiciary with the Supreme Court (Article 124) at the top, High Courts in the States (Article 214), and subordinate courts below. Supreme Court judges retire at 65; High Court judges at 62. The Supreme Court settles disputes between the Centre and States (Article 131) and can give advisory opinions to the President (Article 143). High Courts supervise all lower courts in their territory (Article 227). Parliament can create a common High Court for two or more States (Article 231).",
+          "articles": ["Article 124", "Article 131", "Article 143", "Article 214", "Article 227", "Article 231"]
+        },
+        {
+          "title": "Appointing judges",
+          "body": "Judges are appointed by the President. Through the Second Judges case (1993) and the Third Judges reference (1998), the Supreme Court developed the collegium system, where senior judges recommend appointments. In 2014, the 99th Amendment created a National Judicial Appointments Commission (NJAC), but the Supreme Court struck it down in 2015 (the Fourth Judges case) to protect judicial independence. District judges are appointed by the Governor in consultation with the High Court (Article 233).",
+          "articles": ["Article 124", "Article 217", "Article 233"]
+        },
+        {
+          "title": "President's Rule and local government",
+          "body": "If a State's government cannot be run according to the Constitution, the President can impose President's Rule (Article 356). In S.R. Bommai (1994), the Supreme Court held this is subject to judicial review and that majority should be tested on the floor of the House. The 73rd and 74th Amendments (1992) gave constitutional status to Panchayats and Municipalities, with five-year terms, regular elections by State Election Commissions, and at least one-third of seats reserved for women.",
+          "articles": ["Article 356", "Article 243D", "Article 243E", "Article 243K"]
+        }
+      ],
+      "questions": [
+        { "id": "st-1", "question": "Who appoints the Governor of a State?", "options": ["The Chief Minister", "The President", "The Chief Justice of the High Court", "The State Legislature"], "answerIndex": 1, "explanation": "Article 155: the Governor is appointed by the President by warrant under hand and seal." },
+        { "id": "st-2", "question": "At what age do High Court judges retire?", "options": ["60", "65", "62", "70"], "answerIndex": 2, "explanation": "High Court judges hold office until 62 (Article 217). Supreme Court judges retire at 65 (Article 124)." },
+        { "id": "st-3", "question": "Which Article provides for President's Rule in a State?", "options": ["Article 356", "Article 352", "Article 360", "Article 365"], "answerIndex": 0, "explanation": "Article 356 deals with failure of constitutional machinery in States. Article 352 is National Emergency; Article 360 is Financial Emergency." },
+        { "id": "st-4", "question": "Which case held that President's Rule is subject to judicial review and majority should be tested on the floor of the House?", "options": ["Kesavananda Bharati", "Minerva Mills", "Indra Sawhney", "S.R. Bommai"], "answerIndex": 3, "explanation": "S.R. Bommai v. Union of India (1994) set limits on Article 356 and stressed the floor test." },
+        { "id": "st-5", "question": "Which Article allows a common High Court for two or more States?", "options": ["Article 231", "Article 214", "Article 226", "Article 241"], "answerIndex": 0, "explanation": "Article 231 lets Parliament establish a common High Court for two or more States or a State and a Union Territory." },
+        { "id": "st-6", "question": "Who appoints the Chief Minister of a State?", "options": ["The President", "The Speaker of the Assembly", "The Governor", "The Prime Minister"], "answerIndex": 2, "explanation": "Article 164: the Chief Minister is appointed by the Governor." },
+        { "id": "st-7", "question": "Which Article gives the Supreme Court original jurisdiction over disputes between the Centre and States?", "options": ["Article 32", "Article 131", "Article 136", "Article 143"], "answerIndex": 1, "explanation": "Article 131 gives the Supreme Court exclusive original jurisdiction in disputes between the Government of India and States, or between States." },
+        { "id": "st-8", "question": "Under which Article can the President seek the Supreme Court's advisory opinion?", "options": ["Article 124", "Article 137", "Article 141", "Article 143"], "answerIndex": 3, "explanation": "Article 143 lets the President refer questions of law or fact of public importance to the Supreme Court for its opinion." },
+        { "id": "st-9", "question": "The National Judicial Appointments Commission (NJAC) was created by which amendment and later struck down?", "options": ["99th Amendment", "97th Amendment", "101st Amendment", "93rd Amendment"], "answerIndex": 0, "explanation": "The 99th Amendment (2014) created the NJAC; the Supreme Court struck it down in 2015, restoring the collegium system." },
+        { "id": "st-10", "question": "Who has the power to create or abolish a State Legislative Council?", "options": ["The Governor", "The State Legislative Assembly alone", "The President alone", "Parliament, on a resolution of the State Assembly"], "answerIndex": 3, "explanation": "Under Article 169, Parliament can create or abolish a Council if the Assembly passes a resolution by special majority." },
+        { "id": "st-11", "question": "What fraction of seats in Panchayats is reserved for women under the Constitution?", "options": ["One-fourth", "At least one-third", "One-half", "Two-fifths"], "answerIndex": 1, "explanation": "Article 243D reserves not less than one-third of seats in Panchayats for women. Several states have raised this to 50% by law." },
+        { "id": "st-12", "question": "Which Article gives the High Court power of superintendence over all courts in its territory?", "options": ["Article 226", "Article 233", "Article 227", "Article 214"], "answerIndex": 2, "explanation": "Article 227 gives every High Court superintendence over all courts and tribunals in its territorial jurisdiction." },
+        { "id": "st-13", "question": "The Governor's power to issue ordinances is in which Article?", "options": ["Article 213", "Article 123", "Article 200", "Article 163"], "answerIndex": 0, "explanation": "Article 213 lets the Governor promulgate ordinances when the State Legislature is not in session." },
+        { "id": "st-14", "question": "The collegium system for appointing judges developed mainly through which case?", "options": ["Kesavananda Bharati case (1973)", "Second Judges case (1993)", "Golaknath case (1967)", "Minerva Mills case (1980)"], "answerIndex": 1, "explanation": "The Second Judges case (1993), refined by the Third Judges reference (1998), established the collegium system." },
+        { "id": "st-15", "question": "Who conducts elections to Panchayats and Municipalities?", "options": ["Election Commission of India", "The District Collector", "The State Government", "The State Election Commission"], "answerIndex": 3, "explanation": "Articles 243K and 243ZA give the State Election Commission charge of local body elections." },
+        { "id": "st-16", "question": "Who is the chief law officer of a State?", "options": ["The Attorney General", "The Advocate General", "The Chief Justice of the High Court", "The State Law Minister"], "answerIndex": 1, "explanation": "Article 165 provides for an Advocate General for each State." },
+        { "id": "st-17", "question": "The Governor holds office during the pleasure of whom?", "options": ["The Chief Minister", "The State Legislature", "The President", "The Supreme Court"], "answerIndex": 2, "explanation": "Article 156: the Governor holds office during the pleasure of the President." }
+      ]
+    },
+    {
+      "id": "amendments",
+      "title": "Amendments & Landmark Cases",
+      "subtitle": "How the Constitution changes and grows",
+      "icon": "🔨",
+      "lessons": [
+        {
+          "title": "How the Constitution is amended",
+          "body": "Article 368 gives Parliament the power to amend the Constitution. Some changes, such as forming new States under Articles 2-4, need only a simple majority and are not treated as amendments under Article 368. Most amendments need a special majority in each House: a majority of total membership and two-thirds of members present and voting. Amendments affecting federal features, like the election of the President or representation of States, also need ratification by at least half of the State legislatures.",
+          "articles": ["Article 368", "Articles 2-4"]
+        },
+        {
+          "title": "The amending power battle",
+          "body": "In Shankari Prasad (1951), the Supreme Court held Parliament could amend Fundamental Rights. In Golaknath (1967), an eleven-judge bench reversed this, ruling Parliament could not take away Fundamental Rights. Parliament responded with the 24th Amendment (1971), affirming its power to amend any part of the Constitution. In Kesavananda Bharati (1973), a thirteen-judge bench, by 7-6, upheld that power but ruled Parliament cannot destroy the Constitution's \"basic structure\".",
+          "articles": ["Article 13", "Article 368", "24th Amendment"]
+        },
+        {
+          "title": "Basic structure and Article 21",
+          "body": "In Indira Nehru Gandhi v. Raj Narain (1975), the Court held free and fair elections are part of the basic structure. In Maneka Gandhi (1978), it held that any law taking away life or personal liberty under Article 21 must be fair, just and reasonable, linking Articles 14, 19 and 21. In Minerva Mills (1980), it struck down parts of the 42nd Amendment that gave Parliament unlimited amending power, holding that limited amending power is itself part of the basic structure.",
+          "articles": ["Article 14", "Article 19", "Article 21", "Article 368"]
+        },
+        {
+          "title": "Major amendments",
+          "body": "1st (1951): Ninth Schedule and new limits on free speech. 7th (1956): States reorganised on linguistic lines. 42nd (1976): called the \"mini-Constitution\"; added Socialist, Secular and Fundamental Duties. 44th (1978): removed the right to property and added safeguards against emergency misuse. 52nd (1985): anti-defection law. 61st (1989): voting age lowered from 21 to 18. 73rd and 74th (1992): local self-government. 101st (2016): GST. 103rd (2019): 10% reservation for economically weaker sections. 106th (2023): one-third seats for women in legislatures.",
+          "articles": ["Article 368"]
+        },
+        {
+          "title": "Rights-expanding judgments",
+          "body": "Olga Tellis (1985) linked the right to livelihood with Article 21. Indra Sawhney (1992) upheld OBC reservation but set a general 50% ceiling and excluded the \"creamy layer\". Vishaka (1997) laid down guidelines against sexual harassment at the workplace. K.S. Puttaswamy (2017) held privacy is a Fundamental Right. Navtej Singh Johar (2018) decriminalised consensual same-sex relations between adults. ADM Jabalpur (1976), which allowed suspension of habeas corpus during the Emergency, was expressly overruled in Puttaswamy.",
+          "articles": ["Article 14", "Article 15", "Article 16", "Article 21"]
+        }
+      ],
+      "questions": [
+        { "id": "am-1", "question": "Which case established the \"basic structure\" doctrine?", "options": ["Golaknath (1967)", "Kesavananda Bharati (1973)", "Minerva Mills (1980)", "Shankari Prasad (1951)"], "answerIndex": 1, "explanation": "Kesavananda Bharati v. State of Kerala (1973) held Parliament cannot amend the basic structure of the Constitution." },
+        { "id": "am-2", "question": "How many judges heard the Kesavananda Bharati case?", "options": ["7", "9", "11", "13"], "answerIndex": 3, "explanation": "A 13-judge bench, the largest in the Supreme Court's history, decided the case by a 7-6 majority." },
+        { "id": "am-3", "question": "Which Article deals with the power of Parliament to amend the Constitution?", "options": ["Article 368", "Article 356", "Article 352", "Article 370"], "answerIndex": 0, "explanation": "Article 368 in Part XX sets out the power and procedure for amending the Constitution." },
+        { "id": "am-4", "question": "Which amendment is often called the \"mini-Constitution\"?", "options": ["44th Amendment", "1st Amendment", "42nd Amendment", "73rd Amendment"], "answerIndex": 2, "explanation": "The 42nd Amendment Act, 1976 made sweeping changes, earning the name \"mini-Constitution\"." },
+        { "id": "am-5", "question": "Which case held that a law depriving personal liberty must be \"fair, just and reasonable\"?", "options": ["Maneka Gandhi (1978)", "A.K. Gopalan (1950)", "ADM Jabalpur (1976)", "Golaknath (1967)"], "answerIndex": 0, "explanation": "Maneka Gandhi v. Union of India (1978) read Articles 14, 19 and 21 together and widened the meaning of personal liberty." },
+        { "id": "am-6", "question": "Which amendment lowered the voting age from 21 to 18?", "options": ["42nd Amendment", "52nd Amendment", "73rd Amendment", "61st Amendment"], "answerIndex": 3, "explanation": "The 61st Amendment Act, 1988, in force from 1989, lowered the voting age to 18 (Article 326)." },
+        { "id": "am-7", "question": "In which case did the Supreme Court rule that Parliament cannot take away or abridge Fundamental Rights?", "options": ["Shankari Prasad (1951)", "Golaknath (1967)", "Sajjan Singh (1965)", "Kesavananda Bharati (1973)"], "answerIndex": 1, "explanation": "Golaknath v. State of Punjab (1967), by 6-5, held Fundamental Rights could not be amended. Kesavananda Bharati later overruled it." },
+        { "id": "am-8", "question": "Which amendment introduced the Goods and Services Tax (GST)?", "options": ["99th Amendment", "100th Amendment", "101st Amendment", "103rd Amendment"], "answerIndex": 2, "explanation": "The 101st Amendment Act, 2016 introduced GST and created the GST Council (Article 279A)." },
+        { "id": "am-9", "question": "Minerva Mills (1980) struck down parts of which amendment?", "options": ["42nd Amendment", "24th Amendment", "44th Amendment", "25th Amendment"], "answerIndex": 0, "explanation": "The Court struck down clauses (4) and (5) added to Article 368 by the 42nd Amendment, which tried to give Parliament unlimited amending power." },
+        { "id": "am-10", "question": "Which case set a general 50% ceiling on reservations and excluded the \"creamy layer\"?", "options": ["Indra Sawhney (1992)", "Champakam Dorairajan (1951)", "M. Nagaraj (2006)", "S.R. Bommai (1994)"], "answerIndex": 0, "explanation": "Indra Sawhney v. Union of India (1992), the Mandal case, upheld OBC reservation with a 50% ceiling and creamy layer exclusion." },
+        { "id": "am-11", "question": "Which judgment laid down guidelines to prevent sexual harassment of women at the workplace?", "options": ["Shah Bano (1985)", "Vishaka (1997)", "Navtej Singh Johar (2018)", "Olga Tellis (1985)"], "answerIndex": 1, "explanation": "Vishaka v. State of Rajasthan (1997) set binding guidelines until Parliament passed the POSH Act in 2013." },
+        { "id": "am-12", "question": "The 106th Amendment (2023) reserves what share of seats for women in the Lok Sabha and State Assemblies?", "options": ["One-fourth", "One-half", "Two-fifths", "One-third"], "answerIndex": 3, "explanation": "The 106th Amendment reserves one-third of seats for women; it takes effect after the next census and delimitation." },
+        { "id": "am-13", "question": "Which case held that free and fair elections are part of the basic structure?", "options": ["S.R. Bommai (1994)", "Minerva Mills (1980)", "Indira Nehru Gandhi v. Raj Narain (1975)", "Maneka Gandhi (1978)"], "answerIndex": 2, "explanation": "In Indira Nehru Gandhi v. Raj Narain (1975), the Court struck down part of the 39th Amendment as it violated free and fair elections." },
+        { "id": "am-14", "question": "Which amendment added the anti-defection law (Tenth Schedule)?", "options": ["52nd Amendment", "42nd Amendment", "61st Amendment", "91st Amendment"], "answerIndex": 0, "explanation": "The 52nd Amendment Act, 1985 added the Tenth Schedule. The 91st Amendment (2003) later removed the split exception." },
+        { "id": "am-15", "question": "Amendments affecting federal features need ratification by how many State legislatures?", "options": ["All States", "Two-thirds of the States", "No State ratification is needed", "At least half of the States"], "answerIndex": 3, "explanation": "Under Article 368(2), such amendments must be ratified by the legislatures of at least half of the States." },
+        { "id": "am-16", "question": "Which amendment provided 10% reservation for economically weaker sections (EWS)?", "options": ["102nd Amendment", "103rd Amendment", "104th Amendment", "105th Amendment"], "answerIndex": 1, "explanation": "The 103rd Amendment Act, 2019 added Articles 15(6) and 16(6) for EWS reservation." },
+        { "id": "am-17", "question": "Which judgment decriminalised consensual same-sex relations between adults?", "options": ["Navtej Singh Johar (2018)", "K.S. Puttaswamy (2017)", "Shayara Bano (2017)", "NALSA (2014)"], "answerIndex": 0, "explanation": "Navtej Singh Johar v. Union of India (2018) read down Section 377 of the IPC for consensual acts between adults." },
+        { "id": "am-18", "question": "Which amendment affirmed Parliament's power to amend any part of the Constitution, including Fundamental Rights, after Golaknath?", "options": ["1st Amendment", "17th Amendment", "24th Amendment", "44th Amendment"], "answerIndex": 2, "explanation": "The 24th Amendment Act, 1971 amended Articles 13 and 368 to overcome Golaknath." }
+      ]
+    }
+  ]
+}
